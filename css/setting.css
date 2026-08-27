@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: clip;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #c1c1c1 #f1f1f1;
+}
+
+.main-wrapper {
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-family);
+}
+@font-face {
+  font-family: Yekan;
+  src: url(../fonts/iranyekanwebregular.e31c09af.woff2);
+}
+:root {
+  --font-family: Yekan;
+}
+@font-face {
+  font-family: YekanMedium;
+  src: url(../fonts/iranyekanwebmedium.2d4f96e5.2d4f96e5.woff);
+}
+:root {
+  --font-family: YekanMedium;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border: 1px solid lightgrey;
+  border-radius: 50%;
+  svg {
+    width: 10px !important;
+    height: 10px !important;
+    path {
+      fill: black;
+    }
+  }
+}

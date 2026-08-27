@@ -1,0 +1,20 @@
+.second-four-banners-wrapper {
+  display: flex;
+  width: 1300px;
+  height: 275px;
+  margin: 15px auto;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  direction: rtl;
+  .first-banner,
+  .second-banner,
+  .third-banner,
+  .fourth-banner {
+    width: 315px;
+    display: inline-block;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+}

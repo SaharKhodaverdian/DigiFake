@@ -1,0 +1,236 @@
+.three-hour-delivery-wrapper {
+  width: 1300px;
+  height: 450px;
+  margin: 20px auto;
+  padding-bottom: 16px;
+  box-sizing: border-box;
+  background-color: #fcf3eb;
+  border-radius: 25px;
+  overflow: hidden;
+  direction: rtl;
+}
+.three-hour-delivery-header {
+  display: flex;
+  flex-flow: row;
+  align-items: center;
+  gap: 100px;
+  width: 100%;
+  height: 25.8px;
+  padding: 10px 16px;
+  margin: 20px;
+}
+.three-hour-delivery-header-right {
+  display: flex;
+  flex-flow: row;
+  align-items: center;
+  gap: 8px;
+  width: 1100px;
+  height: 23.75px;
+  .three-hour-delivery-header-text {
+    font-size: 19px;
+    font-weight: 570;
+  }
+}
+.three-hour-delivery-header-left {
+  display: flex;
+  flex-flow: row;
+  align-items: center;
+  gap: 5px;
+  padding-left: 15px;
+  width: 120px;
+  height: 23.75px;
+  margin-left: 15px;
+  .three-hour-delivery-header-more {
+    font-size: 14px;
+    opacity: 0.9;
+  }
+  .arrow-svg {
+    width: 15px;
+    opacity: 0.9;
+  }
+}
+
+.three-hour-delivery-address {
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 1270px;
+  height: 35px;
+  background-color: #0000000a;
+  padding-left: 10px 12px;
+  border-radius: 10px;
+  gap: 4px;
+  margin: 12px 16px 0px;
+}
+.three-hour-delivery-address-text {
+  margin-right: 15px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+.three-hour-delivery-address-svg {
+  width: 17px;
+  margin-left: 15px;
+  opacity: 0.7;
+}
+
+.three-hour-delivery-categories {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  margin: 15px;
+  .button {
+    height: 30px;
+    text-align: center;
+    background-color: #fcf3eb;
+    color: black;
+    opacity: 0.9;
+    border: 1px solid lightgrey;
+    padding: 5px 15px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-family: inherit;
+    cursor: pointer;
+  }
+}
+.three-hour-delivery-categories .button {
+  height: 30px;
+  text-align: center;
+  background-color: #fcf3eb;
+  color: black;
+  opacity: 0.9;
+  border: 1px solid lightgrey;
+  padding: 5px 15px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.three-hour-delivery-categories .button.active {
+  background-color: #ef394e;
+  color: #fff;
+  border-color: #ef394e;
+  opacity: 1;
+}
+
+/*sliders swiper and cards style */
+.three-hour-delivery-swiper {
+  width: calc(100% - 48px);
+  margin: 15px auto 0;
+  padding: 10px 0;
+  position: relative;
+}
+
+.three-hour-delivery-swiper .product-card.swiper-slide {
+  height: 270px;
+  width: 165px;
+  background-color: #ffffff;
+  border-radius: 0;
+  padding: 0px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  transition:
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+  user-select: none;
+}
+
+.three-hour-delivery-swiper .product-card.swiper-slide:first-child {
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.three-hour-delivery-swiper .product-card.swiper-slide:last-child {
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+}
+
+.three-hour-delivery-swiper .product-card.swiper-slide:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+}
+
+.three-hour-delivery-swiper .product-image {
+  width: 100%;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.three-hour-delivery-swiper .product-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.three-hour-delivery-swiper .product-title {
+  font-size: 13px;
+  height: 44px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #23254e;
+  margin: 10px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  text-align: right;
+}
+
+.three-hour-delivery-swiper .product-price {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #23254d;
+}
+
+.three-hour-delivery-swiper .swiper-button-next,
+.three-hour-delivery-swiper .swiper-button-prev {
+  background-color: #ffffff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.three-hour-delivery-swiper .swiper-button-next::after,
+.three-hour-delivery-swiper .swiper-button-prev::after {
+  font-size: 16px;
+  font-weight: bold;
+  color: #3f3f3f;
+}
+
+.three-hour-delivery-swiper .swiper-button-next:hover,
+.three-hour-delivery-swiper .swiper-button-prev:hover {
+  background-color: #f7f7f7;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pricetooman {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  gap: 5px;
+  align-items: center;
+  img {
+    width: 15px;
+    height: 15px;
+    opacity: 0.7;
+    margin-left: 15px;
+  }
+}

@@ -1,0 +1,31 @@
+.amazing-wrapper-green {
+  width: 1300px;
+  height: 300px;
+  margin: 10px auto;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #79bc32;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  overflow: hidden;
+  direction: rtl;
+}
+
+.amazing-card {
+  cursor: pointer;
+}
+
+.amazing-wrapper-green .swiper-button-next,
+.amazing-wrapper-green .swiper-button-prev {
+  color: #79bc32;
+}
+
+.amazing-wrapper-green .percentage {
+  background-color: #558b2f;
+}
+
+.amazing-wrapper-green .arrow-more-box {
+  border: 1.6px solid #1672dd;
+}

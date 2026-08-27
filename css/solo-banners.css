@@ -1,0 +1,13 @@
+.solo-banner {
+  display: flex;
+  flex-direction: row;
+  width: 1300px;
+  height: 160px;
+  margin: 10px auto;
+  img {
+    width: 1300px;
+    height: 160px;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+}

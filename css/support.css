@@ -1,0 +1,22 @@
+.support-fixed-item {
+  display: flex;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  z-index: 10000;
+  background-image: linear-gradient(
+    150deg,
+    rgb(127, 83, 239) 14.63%,
+    rgb(37, 134, 255) 100%
+  );
+  background-color: rgb(127, 83, 239);
+  border-radius: 25px;
+  position: fixed;
+  top: 90%;
+  right: 95%;
+  img {
+    width: 26px;
+    height: 26px;
+    margin: 0 auto;
+  }
+}

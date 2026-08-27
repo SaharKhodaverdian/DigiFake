@@ -1,0 +1,265 @@
+/* bottom header */
+.bottom-header {
+  position: relative;
+  z-index: 9000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+  max-width: 1660px;
+  margin: 0 auto;
+  background-color: #fff;
+}
+
+/* منو سمت راست */
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* آدرس سمت چپ */
+.address {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+/* navbar و آیکون‌ها */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-sizing: border-box;
+}
+/* جداکننده‌ها */
+.menu span {
+  display: inline-block;
+  width: 1px;
+  height: 15px;
+  background-color: lightgrey;
+  margin: 0 5px;
+}
+.nav-icon {
+  height: 20px;
+  opacity: 0.5;
+}
+/* لینک‌های معمولی منو */
+.fake-market-nav,
+.amazing-nav,
+.bestselling-nav,
+.question-nav,
+.sell-here-nav {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-family);
+  color: gray;
+  font-size: 12px;
+  text-decoration: none;
+}
+.category-of-products,
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: black;
+  opacity: 0.8;
+  font-size: 14px;
+  text-decoration: none;
+  font-family: var(--font-family);
+  font-weight: lighter;
+}
+.nav-link img {
+  width: 20px;
+  height: 20px;
+  opacity: 0.8;
+}
+.nav-link {
+  transition: 100ms;
+}
+.nav-link:hover {
+  color: black;
+  opacity: 1;
+}
+/* آیتم اصلی دسته‌بندی */
+.nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.nav-item::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 200px;
+  height: 20px;
+  background-color: transparent;
+}
+
+.nav-submenu {
+  position: absolute;
+  top: 100%;
+  right: 30px;
+  width: 70vw;
+  height: 60vh;
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  border-bottom-left-radius: 20px;
+  display: none;
+  z-index: 9000;
+}
+
+.nav-item:hover .nav-submenu {
+  display: flex;
+}
+.nav-submenu-right {
+  width: 15%;
+  height: 100%;
+  background-color: #ecedef;
+  overflow-y: auto;
+  overflow-x: hidden;
+  direction: ltr;
+}
+
+
+.nav-submenu-right-item {
+  direction: rtl;
+  .nav-submenu-right-item-submenu {
+    width: 85%;
+    height: 100%;
+    background-color: white;
+    position: absolute;
+    justify-content: space-between;
+    left: 0;
+    top: 0;
+    display: none;
+    padding: 20px;
+    box-sizing: border-box;
+    direction: rtl;
+    overflow-y: scroll;
+  
+  }
+  &:hover .nav-submenu-right-item-submenu {
+    display: block;
+    
+  }
+}
+.bluea {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  margin: 10px;
+  h6{
+    color: #1672dd;
+    cursor: pointer;
+  }
+  img{
+    width: 18px;
+  }
+}
+
+.active-mobile {
+  display: block !important;
+}
+
+
+.submenu-columns-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  margin: 10px;
+  gap: 30px;
+  .submenu-column {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    .submenu-row-sections{
+      display: flex;
+      flex-direction: row;
+      justify-content: right;
+      align-items: center;
+      gap: 5px;
+      margin-top: 15px;
+      margin-right: 10px;
+      cursor: pointer;
+      .red-divider {
+        width: 2px;
+        height: 18px;
+        background-color: crimson;
+      }
+      h5{
+        color: rgb(49, 49, 49);
+        font-weight: 400;
+      }
+      img{
+        width: 16px;
+        height: 16px;
+      }
+  
+    }
+    .submenu-column-sections{
+      display: flex;
+      flex-direction: column;
+      justify-content: right;
+      justify-self:start;
+      align-items: start;
+      gap: 5px;
+      margin-top: 5px;
+      margin-right: 10px;
+      cursor: pointer;
+      h6 {
+        margin-top: 10px;
+        color: rgb(138, 138, 138);
+        font-weight: 300;
+      }
+    }
+  }
+}
+
+.nav-submenu-right-item {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.nav-submenu-right-item a {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #424750;
+  font-size: 12px;
+  font-family: var(--font-family);
+  transition: color 150ms ease;
+}
+
+.nav-submenu-right-item .icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.nav-submenu-right-item .icon-red {
+  display: none;
+}
+
+.nav-submenu-right-item:hover {
+  background-color: #fff;
+}
+
+.nav-submenu-right-item:hover a {
+  color: rgb(239, 57, 78);
+}
+
+.nav-submenu-right-item:hover .icon-black {
+  display: none;
+}
+
+.nav-submenu-right-item:hover .icon-red {
+  display: inline-block;
+}
